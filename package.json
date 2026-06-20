@@ -1,0 +1,22 @@
+{
+  "name": "dev-masterkit",
+  "version": "0.1.0",
+  "description": "The master collection of developer tools, skills, prompts, and tricks for the AI era. Curated, practical, constantly updated.",
+  "author": "H. A. Alsaibai",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/hussain-alsaibai/dev-masterkit"
+  },
+  "keywords": [
+    "developer-tools",
+    "ai-coding",
+    "mcp",
+    "prompts",
+    "productivity",
+    "cli",
+    "openclaw",
+    "skills",
+    "curated"
+  ]
+}
